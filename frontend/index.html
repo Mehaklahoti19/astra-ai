@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat Agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>Astra</h1>
+            <p class="subtitle">Your AI Assistant | Voice & Text Enabled</p>
+        </header>
+
+        <!-- Chat Container -->
+        <div class="chat-container">
+            <!-- Messages Area -->
+            <div id="chat-messages" class="chat-messages">
+                <!-- Welcome message -->
+                <div class="message ai-message">
+                    <div class="message-content">
+                        Hello! I'm Astra, your AI assistant. How can I help you today? You can type or use the microphone to speak to me!
+                    </div>
+                    <div class="message-time" id="welcome-time"></div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area">
+                <div class="input-container">
+                    <button id="mic-btn" class="mic-btn" title="Click to speak">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                            <line x1="12" y1="19" x2="12" y2="23"></line>
+                            <line x1="8" y1="23" x2="16" y2="23"></line>
+                        </svg>
+                    </button>
+                    <input 
+                        type="text" 
+                        id="user-input" 
+                        class="user-input" 
+                        placeholder="Type your message or click the mic to speak..."
+                        autocomplete="off"
+                    >
+                    <button id="send-btn" class="send-btn" title="Send message">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </div>
+                <div class="voice-controls">
+                    <button id="speak-btn" class="voice-btn" title="Toggle voice output">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                        </svg>
+                        <span id="speak-status">Voice: On</span>
+                    </button>
+                    <span id="listening-indicator" class="listening-indicator hidden">🎤 Listening...</span>
+                </div>
+                <div id="loading-indicator" class="loading-indicator hidden">
+                    <span class="loading-dots"></span> Astra is thinking...
+                </div>
+                <div id="error-message" class="error-message hidden"></div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Astra - Your Voice & Text AI Assistant | Powered by Groq</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

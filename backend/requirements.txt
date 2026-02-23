@@ -1,0 +1,19 @@
+# AI Chat Agent Backend Dependencies
+
+# FastAPI - Modern, fast web framework for building APIs
+fastapi==0.109.0
+
+# Uvicorn - ASGI server to run FastAPI
+uvicorn[standard]==0.27.0
+
+# Requests - For making HTTP calls
+requests==2.31.0
+
+# Groq API client
+groq==0.4.0
+
+# Python-dotenv - For loading environment variables from .env file
+python-dotenv==1.0.0
+
+# Pydantic - Data validation (comes with FastAPI but pinned for compatibility)
+pydantic==2.5.3
